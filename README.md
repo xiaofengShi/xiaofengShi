@@ -8,6 +8,7 @@ I build dependable foundation models for specialized domains through post-traini
 
 ## Selected research
 
+- **[InstructReplay](https://arxiv.org/abs/2611.32918)** `2026 preprint` — Replays an instruction-tuned model’s own replies to reduce general-capability loss during factual fine-tuning. [Code](https://github.com/xiaofengShi/InstructReplay) · [Project page](https://xiaofengshi.github.io/InstructReplay/)
 - **[MechVQA / MechVL](https://arxiv.org/abs/2605.30794)** `ICML 2026` — A benchmark and domain-specialized models for understanding mechanical drawings. [Code](https://github.com/xiaofengShi/MechVQA) · [Data & models](https://huggingface.co/collections/XiaofengAlg/mechvqa)
 - **[IAR](https://arxiv.org/abs/2608.20281)** `2026 preprint` — Staged post-training to internalize document knowledge, align question answering, and recover general capabilities without retrieval.
 - **[SPAR / SPARBench](https://arxiv.org/abs/2507.15245)** `2025 preprint` — Multi-agent scholarly retrieval with an evaluation dataset. [Code](https://github.com/xiaofengShi/SPAR) · [Data](https://huggingface.co/datasets/XiaofengAlg/SPARBench)
