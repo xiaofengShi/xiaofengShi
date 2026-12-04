@@ -5,9 +5,9 @@
 Teaching foundation models specialized domain knowledge without forgetting general capabilities — spanning **post-training**, **multimodal reasoning**, and **research agents**.
 
 [![Venues](https://img.shields.io/badge/Venues-ICML%202026%20%C2%B7%20AAAI%202025%20%C2%B7%20COLING%202025-1e3a5f?style=flat-square)](https://xiaofengshi.com/research/)
-[![Papers](https://img.shields.io/badge/Papers-13%20Published%20%26%20Preprints-0f766e?style=flat-square)](https://scholar.google.com/citations?user=DJLXJtAAAAAJ&hl=en)
-[![BAAI Open Data](https://img.shields.io/badge/BAAI%20Open%20Data-466K%2B%20HF%20downloads-b45309?style=flat-square)](https://huggingface.co/XiaofengAlg)
-[![GitHub Stars](https://img.shields.io/badge/GitHub-3.5K%2B%20stars-24292f?style=flat-square)](https://github.com/xiaofengShi?tab=repositories&type=source)
+[![Affiliation](https://img.shields.io/badge/Affiliation-BAAI-0f766e?style=flat-square)](https://xiaofengshi.com/about/)
+[![Open Data & Models](https://img.shields.io/badge/Open%20Data%20%26%20Models-Hugging%20Face-b45309?style=flat-square)](https://huggingface.co/XiaofengAlg)
+[![Research & Patents](https://img.shields.io/badge/Research%20%26%20Patents-xiaofengshi.com-24292f?style=flat-square)](https://xiaofengshi.com/)
 
 [Website](https://xiaofengshi.com/) · [Hugging Face](https://huggingface.co/XiaofengAlg) · [Google Scholar](https://scholar.google.com/citations?user=DJLXJtAAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/xiaofengshi2026/) · [OpenReview](https://openreview.net/profile?id=~Xiaofeng_Shi1) · [ORCID](https://orcid.org/0009-0009-6052-7713) · [Email](mailto:xfshi@baai.ac.cn)
 
@@ -23,11 +23,11 @@ Teaching foundation models specialized domain knowledge without forgetting gener
 
 **More papers** — Post-training: [Wnuan](https://arxiv.org/abs/2608.01862) · [RAFT](https://arxiv.org/abs/2606.00147) · [SFTKey](https://arxiv.org/abs/2512.21017) · [MoSLD (COLING 2025)](https://arxiv.org/abs/2412.08946) | Multimodal & domain LLMs: [ChartWalker](https://arxiv.org/abs/2606.23997) · [CareBot (AAAI 2025)](https://doi.org/10.1609/aaai.v39i24.34799) · [Aquila-Med](https://arxiv.org/abs/2406.12182)
 
-[Full Research Index (13 papers)](https://xiaofengshi.com/research/) · [19 Published Patents](https://xiaofengshi.com/patents/) · [Research Collaboration](https://xiaofengshi.com/about/#Collaboration)
+[Full Research Index](https://xiaofengshi.com/research/) · [Published Patents](https://xiaofengshi.com/patents/) · [Research Collaboration](https://xiaofengshi.com/about/#Collaboration)
 
 ## Open data, agent skills & contributions
 
-- **BAAI open datasets (466K+ HF downloads)** — [CCI3.0-HQ](https://huggingface.co/datasets/BAAI/CCI3-HQ) (~180K, [Paper](https://arxiv.org/abs/2410.18505)) · [IndustryCorpus2](https://huggingface.co/datasets/BAAI/IndustryCorpus2) (~185K) · [IndustryCorpus](https://huggingface.co/datasets/BAAI/IndustryCorpus) (~96K) · [IndustryInstruction](https://huggingface.co/datasets/BAAI/IndustryInstruction) (~5.5K).
+- **BAAI open datasets** — [CCI3.0-HQ](https://huggingface.co/datasets/BAAI/CCI3-HQ) (high-quality Chinese pre-training corpus, [Paper](https://arxiv.org/abs/2410.18505)) · [IndustryCorpus2](https://huggingface.co/datasets/BAAI/IndustryCorpus2) & [IndustryCorpus](https://huggingface.co/datasets/BAAI/IndustryCorpus) (multilingual multi-industry corpora) · [IndustryInstruction](https://huggingface.co/datasets/BAAI/IndustryInstruction).
 - **Agent skills & research tools** — [paper-reading-skill](https://github.com/xiaofengShi/paper-reading-skill) (standalone offline HTML paper atlases) · [handoff-skill](https://github.com/xiaofengShi/handoff-skill) (session & project handoffs for coding agents) · [prompt-thinking-toolkit](https://github.com/xiaofengShi/prompt-thinking-toolkit) · [ai-avatar-skill](https://github.com/xiaofengShi/ai-avatar-skill).
-- **Shared-project contributions** — [FlagAI](https://github.com/FlagAI-Open/FlagAI) (3.9K★, [Aquila-SQL commit](https://github.com/FlagAI-Open/FlagAI/commit/aed9b77c2b3448e794c66ae577361fc80db40d81)) · [patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill) (14K★, [CNIPA retrieval commit](https://github.com/handsomestWei/patent-disclosure-skill/commit/49e9bd040a20c7a1aa776b924ef798ebeca0cd63)).
-- **Earlier open source *(legacy, maintenance-only)*** — [CHINESE-OCR](https://github.com/xiaofengShi/CHINESE-OCR) (3K★) · [Image2Katex](https://github.com/xiaofengShi/Image2Katex) (293★).
+- **Shared-project contributions** — [FlagAI](https://github.com/FlagAI-Open/FlagAI) ([Aquila-SQL commit](https://github.com/FlagAI-Open/FlagAI/commit/aed9b77c2b3448e794c66ae577361fc80db40d81)) · [patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill) ([CNIPA retrieval commit](https://github.com/handsomestWei/patent-disclosure-skill/commit/49e9bd040a20c7a1aa776b924ef798ebeca0cd63)).
+- **Earlier open source *(legacy, archived / maintenance-only)*** — [CHINESE-OCR](https://github.com/xiaofengShi/CHINESE-OCR) · [Image2Katex](https://github.com/xiaofengShi/Image2Katex).
