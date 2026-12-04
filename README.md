@@ -25,9 +25,15 @@ Teaching foundation models specialized domain knowledge without forgetting gener
 
 [Full Research Index](https://xiaofengshi.com/research/) · [Published Patents](https://xiaofengshi.com/patents/) · [Research Collaboration](https://xiaofengshi.com/about/#Collaboration)
 
-## Open data, agent skills & contributions
+## Open data at BAAI
 
-- **BAAI open datasets** — [CCI3.0-HQ](https://huggingface.co/datasets/BAAI/CCI3-HQ) (high-quality Chinese pre-training corpus, [Paper](https://arxiv.org/abs/2410.18505)) · [IndustryCorpus2](https://huggingface.co/datasets/BAAI/IndustryCorpus2) & [IndustryCorpus](https://huggingface.co/datasets/BAAI/IndustryCorpus) (multilingual multi-industry corpora) · [IndustryInstruction](https://huggingface.co/datasets/BAAI/IndustryInstruction).
+- [CCI3.0-HQ](https://huggingface.co/datasets/BAAI/CCI3-HQ) ![CCI3.0-HQ total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FBAAI%2FCCI3-HQ%3Fexpand%3DdownloadsAllTime&query=%24.downloadsAllTime&label=total%20downloads&style=flat-square) — high-quality Chinese pre-training corpus · [Paper](https://arxiv.org/abs/2410.18505)
+- [IndustryCorpus2](https://huggingface.co/datasets/BAAI/IndustryCorpus2) ![IndustryCorpus2 total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FBAAI%2FIndustryCorpus2%3Fexpand%3DdownloadsAllTime&query=%24.downloadsAllTime&label=total%20downloads&style=flat-square) — multilingual multi-industry pre-training corpus
+- [IndustryCorpus](https://huggingface.co/datasets/BAAI/IndustryCorpus) ![IndustryCorpus total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FBAAI%2FIndustryCorpus%3Fexpand%3DdownloadsAllTime&query=%24.downloadsAllTime&label=total%20downloads&style=flat-square) — original multilingual multi-industry corpus
+- [Industry Instruction](https://huggingface.co/datasets/BAAI/IndustryInstruction) ![Industry Instruction total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FBAAI%2FIndustryInstruction%3Fexpand%3DdownloadsAllTime&query=%24.downloadsAllTime&label=total%20downloads&style=flat-square) — multilingual multi-industry instruction corpus
+
+## Agent skills, contributions & earlier open source
+
 - **Agent skills & research tools** — [paper-reading-skill](https://github.com/xiaofengShi/paper-reading-skill) (standalone offline HTML paper atlases) · [handoff-skill](https://github.com/xiaofengShi/handoff-skill) (session & project handoffs for coding agents) · [prompt-thinking-toolkit](https://github.com/xiaofengShi/prompt-thinking-toolkit) · [ai-avatar-skill](https://github.com/xiaofengShi/ai-avatar-skill).
 - **Shared-project contributions** — [FlagAI](https://github.com/FlagAI-Open/FlagAI) ([Aquila-SQL commit](https://github.com/FlagAI-Open/FlagAI/commit/aed9b77c2b3448e794c66ae577361fc80db40d81)) · [patent-disclosure-skill](https://github.com/handsomestWei/patent-disclosure-skill) ([CNIPA retrieval commit](https://github.com/handsomestWei/patent-disclosure-skill/commit/49e9bd040a20c7a1aa776b924ef798ebeca0cd63)).
-- **Earlier open source *(legacy, archived / maintenance-only)*** — [CHINESE-OCR](https://github.com/xiaofengShi/CHINESE-OCR) · [Image2Katex](https://github.com/xiaofengShi/Image2Katex).
+- **Earlier open source *(legacy, archived / maintenance-only)*** — [CHINESE-OCR](https://github.com/xiaofengShi/CHINESE-OCR) ![CHINESE-OCR stars](https://img.shields.io/github/stars/xiaofengShi/CHINESE-OCR?style=flat-square) · [Image2Katex](https://github.com/xiaofengShi/Image2Katex).
