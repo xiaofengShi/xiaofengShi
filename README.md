@@ -9,7 +9,7 @@ Teaching foundation models specialized domain knowledge without forgetting gener
 [![Open Data & Models](https://img.shields.io/badge/Open%20Data%20%26%20Models-Hugging%20Face-b45309?style=flat-square)](https://huggingface.co/XiaofengAlg)
 [![Research & Patents](https://img.shields.io/badge/Research%20%26%20Patents-xiaofengshi.com-24292f?style=flat-square)](https://xiaofengshi.com/)
 
-[Website](https://xiaofengshi.com/) · [Hugging Face](https://huggingface.co/XiaofengAlg) · [Google Scholar](https://scholar.google.com/citations?user=DJLXJtAAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/xiaofengshi2026/) · [OpenReview](https://openreview.net/profile?id=~Xiaofeng_Shi1) · [ORCID](https://orcid.org/0009-0009-6052-7713) · [Email](mailto:xfshi@baai.ac.cn)
+[Website](https://xiaofengshi.com/) · [Hugging Face](https://huggingface.co/XiaofengAlg) · [Google Scholar](https://scholar.google.com/citations?user=DJLXJtAAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/xiaofengshi1991/) · [OpenReview](https://openreview.net/profile?id=~Xiaofeng_Shi1) · [ORCID](https://orcid.org/0009-0009-6052-7713) · [Email](mailto:xfshi@baai.ac.cn)
 
 ## Selected research
 
